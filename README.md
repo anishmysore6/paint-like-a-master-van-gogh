@@ -1,4 +1,4 @@
-# ENGR-126 — Project 16: Paint Like a Master (Van Gogh)
+# Paint Like a Master (Van Gogh) 🎨
 
 ENGR-126 · Vibe Coding with AI · VCU College of Engineering · Project 16
 
